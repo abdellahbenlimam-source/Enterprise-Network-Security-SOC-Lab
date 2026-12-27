@@ -1,0 +1,38 @@
+[
+  {
+    "id": "SOC-001",
+    "type": "External ICMP Request",
+    "source": "198.51.100.10",
+    "destination": "10.0.0.2",
+    "control": "IPS",
+    "status": "Blocked",
+    "evidence": "Four lost pings; signature 2004 alerts on SRV-MONITOR."
+  },
+  {
+    "id": "SOC-002",
+    "type": "Unauthorized VLAN Access",
+    "source": "192.168.60.21",
+    "destination": "192.168.30.21",
+    "control": "ACL",
+    "status": "Blocked",
+    "evidence": "Four unreachable replies; ACL_GUEST_IN deny counter 4."
+  },
+  {
+    "id": "SOC-003",
+    "type": "Unauthorized SSH Access",
+    "source": "192.168.10.21",
+    "destination": "192.168.99.2",
+    "control": "SSH Access",
+    "status": "Blocked",
+    "evidence": "Admin timeout; IT login succeeded. Exact blocking ACL not isolated."
+  },
+  {
+    "id": "SOC-004",
+    "type": "Rogue Device Connection",
+    "source": "192.168.10.100",
+    "destination": "SW-ACCESS-1 Fa0/1",
+    "control": "Port Security",
+    "status": "Resolved",
+    "evidence": "Secure-shutdown, one violation; legitimate PC restored per operator confirmation."
+  }
+]
